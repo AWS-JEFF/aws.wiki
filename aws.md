@@ -1,0 +1,84 @@
+AWS COMPUTE - Services allowing you to develop, run, and scale your applications and workloads in the world's most powerful, secure and innovative compute cloud.
+
+AWS computing services have the following characteristics:
+* Right compute for your workloads
+* Accelerate from idea to market
+* Offers built in security
+* Flexibility to optimize costs
+* Provide compute resources when you need it
+
+AMAZON ELASTIC COMPUTE CLOUD (EC2) - Provide scalable computing capacity in AWS cloud. 
+                                   - Eliminates to invest in hardware up front to deploy application faster
+                                   - Launch as many or as fewer virtual servers as you need, configure security and networking, and manage storage
+                                   - Enables to scale up or down to handles changes in requirements or spikes in popularity, reducing your need to 
+                                                forecast traffic
+EC2 AUTO SCALING - Suited for applications that have unpredictable demands patterns that can experience hourly, daily or weekly variability usage
+                 - Managed costs and eliminate over-provisioning of capacity during times when it is not needed
+                 - Find an unhealthy instances, terminate instances, and launch a new one based on the scaling plan
+ 
+3 MAIN COMPONENTS TO EC2 AUTO SCALING
+
+LAUNCH TEMPLATE - Enable you to store launch parameters to that you do not to specify them every time you launch an instance
+AUTO SCALING GROUPS - EC2 are organized into groups so that they can be treated as a logical unit for the purposes of scaling and management
+SCALING POLICIES - Tells auto scaling when and how to scale. Can occur manually, on schedule or on demand
+
+LOAD BALANCER - Serves as the single point of contact for clients
+              - Distributes incoming application traffic across multiple targets, such as EC2 instances in multiple Availability Zones
+
+KEYPAIR - Consisting of private key and public key, is a set of security credentials that you use to prove your identity when connecting to an 
+          instance
+SECURITY GROUP - Act as a network firewall for your instance to control inbound and outbound traffic
+               - Specify the protocols and addresses you want to allow in your firewall
+SESSION MANAGER - Fully managed AWS Systems Manager capability that lets you manage your Amazon EC2 instances through an interactive one-click 
+                  browser-based shell or through the AWS CLI
+
+AWS AUTO SCALING - Monitors your applications and automatically adjust capacity to maintain steady, predictable performance at lowest possible cost
+                 - Easy to setup applications scaling for multiple resources across multiple services in minutes
+                 - Allows you to optimize performances, costs, and balance between them
+CLOUDFORMATION - Service that help you model and setup your AWS resources in less time and more time focusing on your applications
+               - Create a template that describe all AWS services that you want and CLOUDFORMATION take care of provisioning and configuring those 
+                   resources for you
+AMAZON MACHINE IMAGE (AMI) - Contains the software configuration(OS,APPLICATION SERVER, APPLICATION) required for the creation of EC2 instance
+EBS-backed AMI - instance root device is an EBS volume created from an EBS snapshot
+Instance store-backed AMI - Instance root device is an instance store volume created from a template stored in S3
+
+                                     NETWORKING AND CONTENT DELIVERY ON AWS
+NETWORK FOUNDATION       APPLICATION NETWORKING           EDGE NETWORKING            NETWORK SECURITY           HYBRID CONNECTIVITY
+       |                            |                            |                           |                           |
+AMAZON VPC               ELASTIC LOAD BALANCING         AMAZON CLOUDFRONT            AWS SHIELD                 AWS DIRECT CONNECT
+AWS TRANSIT GATEWAY      AWS APP MESH                   AMAZON ROUTE 53              AWS WAF                    AWS VPN - CLIENT
+AWS PRIVATELINK          AMAZON API GATEWAY             AWS GLOBAL ACCELERATOR       AWS FIREWALL MANAGER       AWS VPN - SITE TO SITE
+                         AWS CLOUD MAP
+
+AWS NETWORKING SERVICES CHARACTERTICS:
+* MORE SECURE
+* HIGHEST NETWORK AVAILABILITY
+* CONSISTENT HIGH PERFORMANCE
+* BROADEST GLOBAL COVERAGE
+
+AMAZON VPC (VIRTUAL PRIVATE CLOUD) - Provision a logically isolated section of the AWS Cloud where you can launch AWS resources in a virtual network 
+                                         that you define
+                                   - Complete control over your virtual networking environment, selection of IP address range, creation of subnet,
+                                           and configuration of route table and network gateways
+CIDR (CLASSLESS INTER-DOMAIN ROUTING) - One of the way to express the address and the size of the network
+                                      - The first 4 IP address & last IP address are not available for the users & cannot be assigned to instances
+KEY                   VALUE
+10.0.0.0           NETWORK ADDRESS
+10.0.0.1           RESERVED FOR VPC ROUTERS FROM AWS
+10.0.0.2           DNS SERVER ADDRESS
+10.0.0.3           RESERVED FOR FUTURE USE FROM AWS
+10.0.0.255         NETWORK BROADCAST ADDRESS
+
+ROUTE TABLE - Contains a set of rules, that are used to determine where network traffic from your subnet or gateway is directed
+AMAZON API GATEWAY - Fully managed service that makes it easy for developers to create, publish, maintain, monitor and secure APIs at any scale
+                   - Act as "front door" for application to access data, business logic or functionality from your backend services
+                   - Can create RESTful APIs, HTTP APIs, WebSocket APIs (enable real-time-two-way communication applications
+   
+Identity and Access Management (IAM) - Specify who or what can access services and resources in AWS
+                                     - Centrally manage fine-grained permissions, and analyze access to refine permissions across AWS
+IAM USER- An identity with long-term credentials that is used to interact with AWS in an account
+IAM ROLES- An identity you can create that has specify permissions with credentials that are valid for short durations
+         - Can be assumed by identities that you trust
+POLICIES - An object in AWS that defines permissions
+USER GROUP- A collections of IAM USERS.
+   
