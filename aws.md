@@ -73,7 +73,13 @@ ROUTE TABLE - Contains a set of rules, that are used to determine where network 
 AMAZON API GATEWAY - Fully managed service that makes it easy for developers to create, publish, maintain, monitor and secure APIs at any scale
                    - Act as "front door" for application to access data, business logic or functionality from your backend services
                    - Can create RESTful APIs, HTTP APIs, WebSocket APIs (enable real-time-two-way communication applications
-   
+
+                                       SECURITY, IDENTITY, AND COMPLIANCE ON AWS
+AMAZON CLOUD DIRECTORY          AMAZON COGNITO        AMAZONGUARDUTY       AMAZON INSPECTOR          AMAZON MACIE            AMAZON ARTIFACT
+AWS CERTIFICATE MANAGER(ACM)    AWS CLOUDSHM      AWS DIRECTORY SERVICE    AWS FIREWALL MANAGER      AWS IAM       AMAZON KEY MANAGEMENT SERVICE(KMS)
+AWS SECRETS MANAGER             AWS SECURITY HUB      AWS SHIELD           AWS SINGLE SIGN-ON        AWS WAF                 AWS DETECTIVE
+AWS RESOURCE ACCESS MANAGER     AWS AUDIT MAMANGER    AWS NETWORK FIREWALL
+
 Identity and Access Management (IAM) - Specify who or what can access services and resources in AWS
                                      - Centrally manage fine-grained permissions, and analyze access to refine permissions across AWS
 IAM USER- An identity with long-term credentials that is used to interact with AWS in an account
@@ -81,4 +87,21 @@ IAM ROLES- An identity you can create that has specify permissions with credenti
          - Can be assumed by identities that you trust
 POLICIES - An object in AWS that defines permissions
 USER GROUP- A collections of IAM USERS.
+
+JSON POLICY STRUCTURE:
+VERSION - JSON VERSION
+EFFECT - use ALLOW or DENY to indicate allow or denies access. DENY has PRIORITY
+PRINCIPAL - implied as USER or ROLE
+ACTION - list of ACTIONS that the policies allows or denies
+RESOURCES - a lists resources name (eg. bucket name or instance name)  to which the action apply
+
+
+MONITORING - AMAZON CLOUDWATCH - Complete visibility into your cloud resources and applications
+
+
+
+
+SIMPLE STORAGE SERVICE (S3) - An object storage service that offers industry-leading scalability, data availability, security and performance
+                            - Use to host Static Website
+ 
    
