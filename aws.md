@@ -12,6 +12,7 @@ AMAZON ELASTIC COMPUTE CLOUD (EC2) - Provide scalable computing capacity in AWS 
                                    - Launch as many or as fewer virtual servers as you need, configure security and networking, and manage storage
                                    - Enables to scale up or down to handles changes in requirements or spikes in popularity, reducing your need to 
                                                 forecast traffic
+                                   - Use to host DYNAMIC WEBSITE
 EC2 AUTO SCALING - Suited for applications that have unpredictable demands patterns that can experience hourly, daily or weekly variability usage
                  - Managed costs and eliminate over-provisioning of capacity during times when it is not needed
                  - Find an unhealthy instances, terminate instances, and launch a new one based on the scaling plan
@@ -41,6 +42,7 @@ CLOUDFORMATION - Service that help you model and setup your AWS resources in les
 AMAZON MACHINE IMAGE (AMI) - Contains the software configuration(OS,APPLICATION SERVER, APPLICATION) required for the creation of EC2 instance
 EBS-backed AMI - instance root device is an EBS volume created from an EBS snapshot
 Instance store-backed AMI - Instance root device is an instance store volume created from a template stored in S3
+APPLICATION LOAD BALANCER - FEATURES SET FOR YOUR APPLICATION WITH HTTP AND HTTPS TRAFFIC
 
                                      NETWORKING AND CONTENT DELIVERY ON AWS
 NETWORK FOUNDATION       APPLICATION NETWORKING           EDGE NETWORKING            NETWORK SECURITY           HYBRID CONNECTIVITY
@@ -73,6 +75,7 @@ ROUTE TABLE - Contains a set of rules, that are used to determine where network 
 AMAZON API GATEWAY - Fully managed service that makes it easy for developers to create, publish, maintain, monitor and secure APIs at any scale
                    - Act as "front door" for application to access data, business logic or functionality from your backend services
                    - Can create RESTful APIs, HTTP APIs, WebSocket APIs (enable real-time-two-way communication applications
+NAT GATEWAY - INSTANCES IN PRIVATE SUBNETS CAN CONNECT TO SERVICES OUTSIDE YOUR VPC, BUT EXTERNAL SERVICES CANNOT INITIATE CONNECTION IN INSTANCE
 
                                        SECURITY, IDENTITY, AND COMPLIANCE ON AWS
 AMAZON CLOUD DIRECTORY          AMAZON COGNITO        AMAZONGUARDUTY       AMAZON INSPECTOR          AMAZON MACIE            AMAZON ARTIFACT
@@ -95,13 +98,50 @@ PRINCIPAL - implied as USER or ROLE
 ACTION - list of ACTIONS that the policies allows or denies
 RESOURCES - a lists resources name (eg. bucket name or instance name)  to which the action apply
 
+                                          MONITORING
+AMAZON CLOUDWATCH - Complete visibility into your cloud resources and applications
+USE CASES
+* INFRASTRUCTURE MONOTORING AND TROUBLESHOOTING
+* APPLICATION MONITORING
+* LOGS ANALYTICS
+* IMPROVE OPERATIONAL PERFORMANCE AND RESOURCE OPTIMIZATION
 
-MONITORING - AMAZON CLOUDWATCH - Complete visibility into your cloud resources and applications
+SIMPLE NOTIFICATION SERVICE (SNS) - Highly available, durable, secure, fully managed pub/sub messaging service
+                                  - Provides topics for high-throughput, push based, many-to-many messaging
 
+                                                             DATABASE              
+RATIONAL                KEY VALUE AND DOCUMENT        IN MEMORY                     WIDE-COLUMN & GRAPH       TIME SERIES & LEDGER     DATA MIGRATION
+   |                               |                      |                                   |                        |                      |
+AMAZON AURORA           AMAZON DYNAMODB               AMAZON ELASTICACHE            AMAZON KEYSPACES          AMAZON TIMESTREAM        AWS DATABASE
+AMAZON RDS              AMAZON DOCUMENTDB             ELASTICACHE for REDIS         (for Apache Cassandra)    AMAZON QUANTUM LEDGER    MIGRATION SER
+AMAZON REDSHIFT         (w/ MongoDB compatibility)    ELASTICACHE for MEMCACHED     AMAZON NEPTUNE            DATABSE(AMAZON QLDB)     VICES(AWS DMS)
+AMAZON RDS ON VMWARE
+ 
+AWS DATABASES CHARACTERISTICS:
+* Purpose-built database
+* Performance at scale
+* Fully managed
+* Secure and High Available
 
+AMAZON RDS (RELATIONAL DATABASE SERVICE) - SERVICE THAT MAKE IT EASY TO SETUP, OPERATE, AND SCALE A RELATIONAL DATABASE IN THE CLOUD
+                                         - PROVIDE COST-EFFICIENT AND RESIZABLE CAPACITY WHILE MANAGING TIME-CONSUMING DATABASE ADMINISTRATION TASK
+AWS SECRET MANAGER - HELPS PROTECTS ACCESS TO YOUR APPLICATIONS, SERVICES AND IT RESOURCES
+                   - CAN EASILY ROTATE, MANAGE AND RETRIEVE DATABASE CREDENTIALS, API KEYS, AND OTHER SECRETS THROUGHOUT THEIR LIFECYCLE
+AMAZON AURORA - A MYSQL AND POSTGRESQL COMPATIBLE ENTERPRISE-CLASS DATABASE
+              - UP TO 5 TIMES THROUGHPUT OF MYSQL AND 3 TIMES THE THROUGHPUT OF POSTGRESQL
 
+                                                                     STORAGE
+AMAZON ELASTIC BLOCK STORE(EBS)        AMAZON ELASTIC FILE SYSTEM       AMAZON FXs             AMAZON FXs for LUSTRE
+AMAZON FXs for Window File Server      AMAZON S3                        AMAZON S3 GLACIER      AWS SNOWBALL
+AWS SNOWBALL EDGE                      AWS SNOWMOBILE                   AWS BACKUP             AWS STORAGE GATEWAY
 
 SIMPLE STORAGE SERVICE (S3) - An object storage service that offers industry-leading scalability, data availability, security and performance
                             - Use to host Static Website
+VERSIONING - KEEPING MULTIPLE VARIANTS OF AN OBJECT IN THE SAME BUCKET
+           - USE TO PRESERVE, RESTORE EVERY VERSION OF EVERY OBJECT STORED IN YOUR AMAZON S3 BUCKET
+           - AFTER YOU ENABLE VERSIONING, YOU CANT UN-VERSION STATE. YOU CAN ONLY SUSPEND VERSIONING ON THAT BUCKET
+LIFECYCLE POLICY - DEFINE ACTIONS YOU WANT AMAZON S3 TO TAKE DURING AN OBJECT'S LIFETIME EG. TRANSITION OBJECTS TO ANOTHER STORAGE CLASS, ARCHIVING 
+                      OR DELETING OBJECTS AFTER A SPECIFIED PERIODS
+
  
    
