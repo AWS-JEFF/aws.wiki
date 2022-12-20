@@ -1,3 +1,5 @@
+CLOUD COMPUTING - ON-DEMAND DELIVERY OF COMPUTE, DATABASE STORAGE, APPLICATION AND OTHER IT RESOURCES THROUGH INTERNET
+
 AWS COMPUTE - Services allowing you to develop, run, and scale your applications and workloads in the world's most powerful, secure and innovative compute cloud.
 
 AWS computing services have the following characteristics:
